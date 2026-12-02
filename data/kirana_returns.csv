@@ -1,0 +1,41 @@
+Bill_No,Bill_Date,Bill_Time,Item,Qty,Rate,Payment_Mode,Cashier,Sales_Amount,Hour
+R00034,2025-04-05,20:40,Eggs (6),-1.0,48.0,Cash,Sunita,-48.0,20
+R00076,2025-04-11,10:07,5 Star 40G,-1.0,20.0,Cash,Rakesh,-20.0,10
+R00083,2025-04-11,20:14,Dairy Milk 50G,-1.0,50.0,UPI,Sunita,-50.0,20
+R00206,2025-04-26,12:13,Gillette Guard Razor,-2.0,30.0,Credit,Rakesh,-60.0,12
+R00297,2025-05-04,17:49,Maggi 4-Pack,-2.0,56.0,UPI,Sunita,-112.0,17
+R00318,2025-05-06,20:09,Amul Taaza Milk 500Ml,-2.0,28.0,UPI,Sunita,-56.0,20
+R00327,2025-05-07,19:55,Good Day Cashew 100G,-2.0,30.0,UPI,Sunita,-60.0,19
+R00345,2025-05-10,10:45,5 Star 40G,-1.0,20.0,UPI,Rakesh,-20.0,10
+R00357,2025-05-11,20:21,Red Label Tea 250G,-6.0,133.0,UPI,Sunita,-798.0,20
+R00526,2025-05-28,19:41,Dove Shampoo 180Ml,-2.0,210.0,Cash,Sunita,-420.0,19
+R00586,2025-06-03,07:20,Amul Butter 100G,-1.0,59.0,UPI,Rakesh,-59.0,7
+R00639,2025-06-08,18:13,Agarbatti Pack,-2.0,50.0,Cash,Sunita,-100.0,18
+R00716,2025-06-15,18:23,Red Label Tea 250G,-1.0,141.0,Cash,Sunita,-141.0,18
+R00756,2025-06-21,11:24,Brown Bread 400G,-1.0,55.0,Credit,Rakesh,-55.0,11
+R00809,2025-06-27,19:02,Lays Classic 52G,-3.0,20.0,UPI,Sunita,-60.0,19
+R00818,2025-06-28,20:00,Thums Up 750Ml,-3.0,40.0,Cash,Sunita,-120.0,20
+R00971,2025-07-13,20:02,Lays Classic 52G,-1.0,20.0,Credit,Sunita,-20.0,20
+R01232,2025-08-10,09:30,Loose Chana,-5.0,90.0,UPI,Rakesh,-450.0,9
+R01378,2025-08-26,13:15,Haldiram Bhujia 200G,-6.0,60.0,UPI,Rakesh,-360.0,13
+R01513,2025-09-09,19:45,Amul Paneer 200G,-2.0,95.0,UPI,Sunita,-190.0,19
+R01556,2025-09-15,18:41,Agarbatti Pack,-3.0,50.0,UPI,Sunita,-150.0,18
+R01604,2025-09-19,17:13,Loose Sugar,-1.0,46.0,Cash,Sunita,-46.0,17
+R01798,2025-10-09,10:30,Basmati Rice 1Kg,-3.0,140.0,UPI,Rakesh,-420.0,10
+R01839,2025-10-11,19:58,Lays Classic 52G,-1.0,19.0,UPI,Sunita,-19.0,19
+R01842,2025-10-11,21:40,Hide & Seek 120G,-2.0,40.0,Cash,Sunita,-80.0,21
+R01997,2025-10-22,10:51,Bisleri 1L,-1.0,20.0,UPI,Rakesh,-20.0,10
+R02161,2025-11-08,08:30,Tata Tea Premium 250G,-4.0,136.0,Cash,Rakesh,-544.0,8
+R02336,2025-11-29,18:36,Good Day Cashew 100G,-1.0,29.0,Cash,Sunita,-29.0,18
+R02432,2025-12-09,18:04,Harpic 500Ml,-2.0,105.0,Cash,Sunita,-210.0,18
+R02476,2025-12-14,20:38,Tata Salt 1Kg,-3.0,28.0,Cash,Sunita,-84.0,20
+R02516,2025-12-19,19:01,Frooti 600Ml,-4.0,35.0,Cash,Sunita,-140.0,19
+R02582,2025-12-26,20:38,Mdh Chana Masala 100G,-1.0,78.0,Cash,Sunita,-78.0,20
+R02896,2026-02-01,11:21,Everest Garam Masala 100G,-1.0,85.0,Cash,Rakesh,-85.0,11
+R03140,2026-02-27,08:53,Maggi Single,-2.0,13.0,Cash,Rakesh,-26.0,8
+R03141,2026-02-27,09:32,Amul Taaza Milk 500Ml,-2.0,30.0,UPI,Rakesh,-60.0,9
+R03161,2026-02-28,18:12,Hide & Seek 120G,-6.0,40.0,UPI,Sunita,-240.0,18
+R03225,2026-03-06,12:30,Hide & Seek 120G,-3.0,40.0,UPI,Rakesh,-120.0,12
+R03241,2026-03-07,18:28,Basmati Rice 1Kg,-1.0,130.0,UPI,Sunita,-130.0,18
+R03330,2026-03-16,18:45,Loose Sugar,-2.0,46.0,UPI,Sunita,-92.0,18
+R03341,2026-03-17,18:10,Amul Paneer 200G,-2.0,95.0,UPI,Sunita,-190.0,18

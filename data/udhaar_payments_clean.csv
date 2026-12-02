@@ -1,0 +1,99 @@
+Date,Customer,Amount_Paid,Mode,Note
+2025-04-24,Jyoti Menon,1500.0,UPI,Full
+2025-04-24,Rajesh Dubey,1000.0,Cash,Not Specified
+2025-04-25,Sandeep Bhatia,3000.0,UPI,Full
+2025-04-26,Aditya Gupta,3000.0,UPI,Not Specified
+2025-04-27,Aarti Banerjee,2000.0,Cash,Not Specified
+2025-04-28,Nisha Garg,1500.0,Cash,Part Payment
+2025-04-30,Arjun Srivastava,1500.0,UPI,Full
+2025-05-03,Ankit Mehta,2000.0,Cash,Part Payment
+2025-05-03,Suresh Kapoor,3000.0,Cash,Not Specified
+2025-05-04,Neha Das,3000.0,Cash,Not Specified
+2025-05-04,Rahul Shah,2000.0,Cash,Full
+2025-05-06,Manish Saxena,500.0,Cash,Not Specified
+2025-05-06,Pankaj Goyal,2000.0,UPI,Part Payment
+2025-05-07,Payal Khanna,3000.0,UPI,Not Specified
+2025-05-07,Seema Chatterjee,3000.0,UPI,Part Payment
+2025-05-08,Vivaan Ghosh,3000.0,UPI,Full
+2025-05-09,Tarun Malhotra,1500.0,Cash,Baaki Next Week
+2025-05-10,Meena Verma,2000.0,UPI,Baaki Next Week
+2025-05-11,Rajesh Dubey,500.0,UPI,Baaki Next Week
+2025-05-12,Aarti Banerjee,500.0,Cash,Baaki Next Week
+2025-05-13,Arjun Srivastava,1000.0,UPI,Not Specified
+2025-05-23,Seema Chatterjee,1912.0,Cash,Not Specified
+2025-05-24,Jyoti Menon,1000.0,UPI,Full
+2025-05-25,Ankit Mehta,3000.0,Cash,Not Specified
+2025-05-27,Aditya Gupta,500.0,Cash,Part Payment
+2025-05-27,Sandeep Bhatia,245.0,Cash,Part Payment
+2025-05-28,Arjun Srivastava,2000.0,UPI,Part Payment
+2025-05-30,Neha Das,1500.0,Cash,Not Specified
+2025-06-01,Nisha Garg,2762.0,Cash,Not Specified
+2025-06-01,Pankaj Goyal,3000.0,Cash,Part Payment
+2025-06-02,Aarti Banerjee,3000.0,Cash,Baaki Next Week
+2025-06-02,Manish Saxena,1500.0,UPI,Not Specified
+2025-06-02,Suresh Kapoor,1500.0,Cash,Not Specified
+2025-06-02,Vivaan Ghosh,1000.0,UPI,Not Specified
+2025-06-04,Tarun Malhotra,3000.0,UPI,Not Specified
+2025-06-06,Payal Khanna,500.0,UPI,Full
+2025-06-08,Rahul Shah,3000.0,Cash,Part Payment
+2025-06-10,Arjun Srivastava,2000.0,UPI,Part Payment
+2025-06-11,Aditya Gupta,88.0,Cash,Baaki Next Week
+2025-06-13,Meena Verma,2000.0,Cash,Part Payment
+2025-06-13,Rajesh Dubey,3000.0,Cash,Not Specified
+2025-06-14,Ankit Mehta,500.0,Cash,Full
+2025-06-16,Pankaj Goyal,526.0,UPI,Not Specified
+2025-06-20,Neha Das,3000.0,Cash,Not Specified
+2025-06-22,Manish Saxena,3000.0,Cash,Baaki Next Week
+2025-06-22,Vivaan Ghosh,1500.0,Cash,Part Payment
+2025-06-23,Rahul Shah,3000.0,UPI,Baaki Next Week
+2025-06-26,Jyoti Menon,3000.0,Cash,Full
+2025-06-28,Aarti Banerjee,1500.0,UPI,Part Payment
+2025-06-28,Payal Khanna,3000.0,UPI,Not Specified
+2025-07-05,Arjun Srivastava,2934.0,Cash,Part Payment
+2025-07-05,Suresh Kapoor,1500.0,UPI,Part Payment
+2025-07-08,Jyoti Menon,1500.0,Cash,Part Payment
+2025-07-08,Tarun Malhotra,1500.0,UPI,Not Specified
+2025-07-10,Rajesh Dubey,500.0,Cash,Not Specified
+2025-07-12,Meena Verma,1500.0,UPI,Not Specified
+2025-07-18,Ankit Mehta,500.0,Cash,Not Specified
+2025-07-18,Manish Saxena,500.0,UPI,Not Specified
+2025-07-19,Rahul Shah,1500.0,Cash,Not Specified
+2025-07-21,Neha Das,2000.0,Cash,Not Specified
+2025-07-23,Suresh Kapoor,1000.0,Cash,Not Specified
+2025-07-25,Meena Verma,1912.0,Cash,Full
+2025-07-25,Payal Khanna,1513.0,UPI,Not Specified
+2025-07-26,Vivaan Ghosh,500.0,Cash,Baaki Next Week
+2025-07-29,Jyoti Menon,500.0,UPI,Part Payment
+2025-08-01,Tarun Malhotra,191.0,Cash,Full
+2025-08-02,Aarti Banerjee,182.0,Cash,Baaki Next Week
+2025-08-11,Rajesh Dubey,1000.0,Cash,Not Specified
+2025-08-14,Ankit Mehta,3000.0,UPI,Baaki Next Week
+2025-08-14,Suresh Kapoor,1000.0,UPI,Not Specified
+2025-08-17,Manish Saxena,1500.0,UPI,Not Specified
+2025-08-17,Rahul Shah,1732.0,UPI,Full
+2025-08-19,Vivaan Ghosh,500.0,Cash,Not Specified
+2025-08-20,Neha Das,1500.0,UPI,Not Specified
+2025-08-24,Jyoti Menon,1500.0,UPI,Baaki Next Week
+2025-09-01,Suresh Kapoor,500.0,UPI,Full
+2025-09-02,Ankit Mehta,1000.0,Cash,Baaki Next Week
+2025-09-10,Rajesh Dubey,1000.0,UPI,Part Payment
+2025-09-12,Vivaan Ghosh,1000.0,UPI,Not Specified
+2025-09-14,Manish Saxena,249.0,UPI,Full
+2025-09-18,Neha Das,1500.0,UPI,Part Payment
+2025-09-24,Rajesh Dubey,3000.0,UPI,Part Payment
+2025-09-27,Ankit Mehta,500.0,Cash,Baaki Next Week
+2025-09-28,Jyoti Menon,646.0,UPI,Baaki Next Week
+2025-09-28,Suresh Kapoor,500.0,Cash,Not Specified
+2025-09-28,Vivaan Ghosh,2000.0,Cash,Full
+2025-10-04,Neha Das,500.0,UPI,Part Payment
+2025-10-26,Rajesh Dubey,500.0,UPI,Full
+2025-10-26,Vivaan Ghosh,593.0,UPI,Part Payment
+2025-11-01,Ankit Mehta,2000.0,UPI,Baaki Next Week
+2025-11-02,Suresh Kapoor,803.0,UPI,Full
+2025-11-05,Neha Das,2000.0,UPI,Full
+2025-11-09,Rajesh Dubey,500.0,Cash,Baaki Next Week
+2025-11-27,Neha Das,301.0,Cash,Baaki Next Week
+2025-11-28,Ankit Mehta,500.0,UPI,Full
+2025-12-06,Rajesh Dubey,861.0,UPI,Part Payment
+2025-12-26,Ankit Mehta,1000.0,Cash,Part Payment
+2026-01-15,Ankit Mehta,630.0,Cash,Part Payment
